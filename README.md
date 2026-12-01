@@ -169,9 +169,3 @@ project root so runtime data is stored in the project's `data/` directory.
 - Possible future work includes password hashing, automated tests, safer
   multi-file operations, backups, and packaged application distribution.
 
-## Author
-
-- **Name:** [Your Name]
-- **Institution:** [Your College/Institution]
-- **Course/Department:** [Your Course or Department]
-- **Contact:** [Your Email Address]
